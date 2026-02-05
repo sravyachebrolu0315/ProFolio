@@ -1,0 +1,557 @@
+body{
+    margin: 0px;
+}
+
+.body-header{
+    background-image: url(image/macbook_mouse.jpg);
+    height: 70vh;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding-top: 1.2rem;
+}
+
+.name-social-container{
+    margin-top: 20vh;
+}
+
+#my-name{
+    font-size: 3rem;
+    letter-spacing: 0.1rem;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.hamburger{
+    display: none;
+    font-size: 2rem;
+    color: white;
+    text-align: right;
+    margin-right: 2.5rem;
+}
+
+.collapse{
+    position: absolute;
+    z-index: 2;
+    width: 8rem;
+    /* height: 33rem; */
+    /* padding: 2px; */
+    right: 4%;
+    background-color: gray;
+    box-shadow: 0 10px 15px 4px #2f2f30;
+}
+
+.collapse p{
+    margin: 0;
+    color: white;
+    text-align: left;
+    padding-left: 8px;
+    margin-bottom: 1px;
+}
+
+.collapse p:hover{
+    text-decoration: underline;
+    color: lightgray;
+    transition: all 0.6s;
+    cursor: pointer;
+}
+
+/* .collapse-list{
+    display: flex;
+    flex-direction: column;
+    color: white;
+} */
+
+.horizontal-list{
+    list-style: none;
+    padding-left: 0px;
+    margin: 0px;
+}
+
+.horizontal-list li{
+    display: inline-block;
+    margin: 0px 8px 8px 0px;
+    font-weight: 100;
+    font-size: 0.9rem;
+}
+
+.horizontal-list li a{
+    color: white;
+    text-decoration: none;
+    transition: color 0.5s;
+    font-weight: 500;
+    font-size: 1rem;
+    margin: 0.6rem;
+}
+
+.horizontal-list li a:hover{
+    color: lightgrey;
+    border-bottom: 1px solid white;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.social-icons li a i{
+    font-size: 1.5rem;
+    padding: 0.8rem;
+    margin-top: 1.2rem;
+    border-radius: 50%;
+}
+
+.social-icons li a:hover{
+    border: none;
+}
+
+.social-icons li a i:hover{
+    box-shadow: 0px 0px 10px 4px white;
+}
+
+.about{
+    height: auto;
+    width: 100%;
+    position: relative;
+}
+
+.my-img{
+    height: 13rem;
+    width: 12rem;
+    margin: auto;
+    margin-top: -15vh;
+    box-shadow: 0px 0px 8px 4px lightgray;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 2rem;
+}
+
+.my-img img{
+    height: 100%;
+    width: 100%; 
+    border-radius: 50%;
+}
+
+.about p{
+    text-align: justify;
+    color: grey;
+    padding: 3rem;
+    margin: 1rem;
+}
+
+.mb75px{
+    margin-bottom: 75px;
+}
+
+strong{
+    color: #2857a4;
+}
+
+section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section:nth-child(2n){
+    background-color: #9e9b9b29;
+}
+
+section:nth-child(2n + 1){
+    background-color: white;
+}
+
+.section-heading{
+    width: auto;
+    padding: 20px 10px 10px;
+    font-weight: 700;
+}
+
+.section-heading span{
+    font-size: 40px;
+    color: #2857a4;
+    display: inline-block;
+    padding-top: 10px;
+    margin-right: 0.5rem;
+}
+
+.skills-display{
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.skill-progress{
+    width: 11rem;
+    height: 3rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /* border: 2px solid black; */
+    overflow: hidden;
+    /* padding: 1rem; */
+    margin: 1rem;
+}
+
+.skill-progress>div{
+    border-radius: 0.8rem 0px 0px 0px;
+}
+
+.skill-name{
+    box-shadow: 1px 0px 5px 3px gray;
+    height: inherit;
+    padding: 0.5rem;
+}
+
+.skill-name span{
+    font-size: 1.3rem;
+    color: white;
+    font-weight: 500;
+    margin-left: 4px;
+}
+
+.Cplus{
+    width: 80%;
+    background-color: #2857a4;
+}
+
+.HTML{
+    width: 80%;
+    background-color: orangered;
+}
+
+.CSS{
+    width: 80%;
+    background-color: #a42877;
+}
+
+.JavaScript{
+    width: 80%;
+    background-color: green;
+}
+
+.JAVA{
+    width: 80%;
+    background-color: orangered;
+}
+
+.Nodejs{
+    width: 80%;
+    background-color: #2857a4;
+}
+
+.timeline{
+    position: relative;
+    width: 75%;
+    /* border: 2px solid black; */
+}
+
+.timeline-box{
+    position: relative;
+    width: 40%;
+    left: 4%;
+    margin: 1rem;
+    /* border: 2px solid black; */
+}
+
+.timeline-box:nth-child(2n){
+    left: 53%;
+}
+
+.timeline-box::after{
+    content: '';
+    border-radius: 50%;
+    height: 0.5rem;
+    width: 0.5rem;
+    background-color: gray;
+    position: absolute;
+    top: 18%;
+    right: -13%;
+    z-index: 1;
+}
+
+.timeline-box:nth-child(2n):after{
+    content: '';
+    border-radius: 50%;
+    height: 0.5rem;
+    width: 0.5rem;
+    background-color: gray;
+    position: absolute;
+    top: 18%;
+    left: -11.3%;
+    z-index: 1;
+}
+
+.timeline-box-head{
+    display: flex;
+    justify-content: space-between;
+}
+
+.timeline-box p{
+    text-align: justify;
+    margin-top: 1rem;
+    color: gray;
+}
+
+.img-div{
+    width: 4rem;
+    height: 3.5rem;
+    /* margin: 0.8rem; */
+}
+
+.img-div img{
+    height: 100%;
+    width: 100%;
+}
+
+.box-head{
+    text-align: right;
+}
+
+.box-head h4{
+    color: #2857a4;
+    font-weight: 700;
+    line-height: 8px;
+}
+
+.box-head h6{
+    color: #df8816;
+}
+
+.box-head span{
+    color: gray;
+    margin-top: 0px;
+    padding: 0px;
+}
+
+.even{
+    text-align: left;
+}
+
+.timeline-divider{
+    border: 3px dashed #0096fa6b;
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    height: 85%;
+    width: 0px;
+}
+
+.timeline-icon{
+    font-size: 1.4rem;
+    position: sticky;
+    top: 20%;
+    transform: rotate(90deg);
+    margin-top: -1rem;
+    z-index: 2;
+    color: #2857a4;
+}
+
+/* .car-icon{
+    font-size: 1.5rem;
+    top: 1%;
+} */
+
+/* .project-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+} */
+
+/* .project-container{
+    max-width: 300px;
+    overflow: hidden;
+    margin: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.project-div{
+    width: 25rem;
+    height: 25rem;
+    margin: 2rem;
+    padding: 1rem;
+}
+
+.project-div img{
+    width: 100%;
+    height: 100%;
+}
+
+.p-tag{
+    transition: all 0.5s ease-in-out;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    color: transparent;
+    text-align: center;
+    padding: 10px;
+}
+
+.project-div:hover{
+    box-shadow: 0px 0px 30px 10px lightblue;
+    transition: all 0.4s ease-out;
+    /* color: black; */
+
+/* 
+.project-div:hover .p-tag{
+    background-color: lightgray;
+    color: black;
+} */
+
+.portfolio-container {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 50px;
+    margin-bottom: 20px;
+    justify-content: space-around;
+}
+
+.portfolio-image-container {
+    max-width: 300px;
+    overflow: hidden;
+    margin: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.portfolio-image-container img {
+    width: 100%;
+    height: 100%;
+}
+
+.portfolio-details {
+    transition: all 0.5s ease-in-out;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    color: transparent;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+}
+
+.portfolio-details p{
+    font: 2rem sans-serif;
+}
+
+.portfolio-image-container:hover {
+    box-shadow: 0 0 20px 5px #74ADC8;
+}
+
+.portfolio-image-container:hover .portfolio-details {
+    background-color: #80808078;
+    color: white;
+}
+
+.contact-head span{
+    color: white;
+}
+
+.contact{
+    background: linear-gradient(60deg, #2857a4, #7928a4);
+}
+
+.contact-container{
+    display: flex;
+    /* gap: 1rem; */
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: -1.5rem;
+}
+
+.message-me {
+    /* display: flex;
+    flex-direction: column; */
+    width: 45%;
+    /* text-align: right; */
+}
+
+.message-me input, .message-me textarea{
+    width: 100%;
+    margin: 0.8rem 0;
+    background-color: transparent;
+    border: transparent;
+    border-bottom: 2px solid white;
+    outline: none;
+}
+
+.message-me button{
+    border: 2px solid white;
+    background-color: transparent;
+    color: white;
+    margin-top: 0.6rem;
+    margin-left: 16vw;
+}
+
+.address-me{
+    display: flex;
+    flex-direction: column;
+    width: 45%; 
+}
+
+.address-me h5{
+    color: white;
+    font-weight: 700;
+}
+
+.address-me p, .address-me a{
+    color: #d0d0d0;
+}
+
+.address-me p{
+    margin: 5px 0;
+    margin-bottom: 15px;
+}
+
+.address-me a{
+    margin-top: 6px;
+    text-decoration: none;
+}
+
+
+
+
+
+@media screen and (max-width: 600px){
+    .timeline-divider{
+        left: 5%;
+    }
+
+    .timeline-box{
+        left: 12% !important;
+        width: 80%;
+    }
+
+    .timeline-box::after{
+        left: -14% !important;
+    }
+
+    .horizontal-list .navbar{
+        display: none;
+    }
+
+    .hamburger{
+        display: block;
+    }
+
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .address-me, .message-me{
+        width: 90%;
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .message-me button{
+        margin-left: 11.5rem;
+    }
+}
